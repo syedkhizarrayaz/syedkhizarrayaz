@@ -19,7 +19,7 @@
 I build production AI for **banking compliance (AML / GRC), payments and trading**. My work follows one doctrine: *AI drafts, deterministic code decides, humans approve, and every value is source-anchored and hash-chain audited.*
 
 - 🏦 **AI Engineer @ Benchmatrix** (Sep 2024 → now): owner of **10 agentic-AI use cases** for banks (3 production-ready, 2 demo-ready). Built a Loss Data Analysis Agent with ~45 endpoints, 56/56 tests and a SHA-256 hash-chained evidence vault, deployed on Kubernetes for a bank demo. Latest: the deployment architecture for all of the programme's AI agents (gateway, agent service, shared vLLM GPU service).
-- 💳 **AI Consultant @ OneMoneyWay** (Nov 2025 → now): ~155 commits in 10 months across a fintech's core backend, AI onboarding backend, CRM and admin panel. Two payment rails (Treezor, Moonrise), Brevo comms migration, AML regulatory reporting.
+- 💳 **AI Consultant @ OneMoneyWay** (Nov 2025 → now): ~155 commits in 10 months across a fintech's core backend, AI onboarding backend, CRM and admin panel. Two payment rails (Treezor, Moonrise), Brevo comms migration, AML regulatory reporting, unified PDF/XLSX statement downloads.
 - 📈 **Freelance app developer @ Microlinks** (Apr → Sep 2026): PSX brokerage websites and Flutter trading apps (FDM Securities, StockBazar, Chase Securities redesign, Aryans Online).
 - 🎓 **MSc Artificial Intelligence Engineering (thesis track)** at Istanbul Okan University, Sep 2026 → 2028. Seminar research: source-grounded LLM extraction of operational-risk loss narratives with small local models.
 - ✍️ Writing real engineering lessons on [Medium](https://medium.com/@syedkhizarrayaz) and [LinkedIn](https://www.linkedin.com/in/syedkhizarrayaz).
@@ -34,12 +34,14 @@ I build production AI for **banking compliance (AML / GRC), payments and trading
 | Local LLMs benchmarked for quote-anchored extraction | **5** (winner: 100% anchor survival, 0 hallucinations) |
 | Production websites and apps shipped in 2026 | **6** (fdm.com.pk, stockbazar.online, aryans.online, trading app v1.1.2 / v1.3.1, OCR service, onboarding module) |
 | Use-case specifications authored | **33** across Incident, Loss Data and RCSA (214 pages) |
+| RegMap fine-tune (Qwen3-1.7B, 30 held-out circulars) | obligation F1 **73% → 92%**, control mapping **15% → 66%** |
 
 ## 🛠️ Featured work
 
 | Project | What it is | Stack |
 |---|---|---|
 | **Loss Data Analysis Agent** | Virtual GRC analyst: enrichment, gap loop, root cause, impact, action plan, review, monitoring. Append-only hash-chained evidence vault. | FastAPI · MySQL 8 · Angular 19 · Ollama · Docker/K8s |
+| [**RegMap**](https://huggingface.co/syedkhizarrayaz/RegMap-Qwen3-1.7B-GGUF) | Qwen Local Hackathon entry: LoRA-tuned Qwen3-1.7B that maps regulatory obligations to bank controls and flags GAPs, running on a CPU laptop. | Qwen3 · LoRA · GGUF · Ollama |
 | **AML Alert Prioritization + Case Analysis** | Random-forest alert scoring plus a GenAI investigation narrative with an evaluator agent. | scikit-learn · imbalanced-learn · FastAPI · OpenRouter/Ollama |
 | **OneMoneyWay AI backend** | Email cadence automation, bank-statement OCR/RAG validation with PII masking, push notifications. | FastAPI · MongoDB · Redis · ChromaDB · AWS ECS |
 | **Tafreeh** (own product) | Booking marketplace for farmhouses, beach huts and sports venues: 3 role portals, 8 API routers, 487 listings seeded. | Flutter · Dart Shelf · PostgreSQL 16 |
@@ -50,6 +52,7 @@ I build production AI for **banking compliance (AML / GRC), payments and trading
 
 ## ✍️ Recent writing
 
+- [RegMap: a 1.7B model that maps regulations to bank controls on a laptop](https://www.linkedin.com/feed/update/urn:li:activity:7532488460012609536/) (LinkedIn demo)
 - [Why your hash-chained audit log breaks on MySQL (and the one-line rule that fixes it)](https://medium.com/@syedkhizarrayaz/why-your-hash-chained-audit-log-breaks-on-mysql-and-the-one-line-rule-that-fixes-it-8e3ed03033ee)
 - [The order is the control: why my AI agent checks the rules before it asks the model](https://medium.com/@syedkhizarrayaz/the-order-is-the-control-why-my-ai-agent-checks-the-rules-before-it-asks-the-model-a66ec32b11e0)
 - [Flutter Web: don't send on a WebSocket before it is ready](https://www.linkedin.com/feed/update/urn:li:activity:7526540559751012352/) (LinkedIn)
@@ -98,4 +101,4 @@ I build production AI for **banking compliance (AML / GRC), payments and trading
   📄 <a href="https://syedkhizarrayaz.github.io/Syed_Khizar_Rayaz_CV.pdf"><b>Download my CV (PDF)</b></a> · <a href="https://syedkhizarrayaz.github.io/Syed_Khizar_Rayaz_CV_OnePage.pdf">one-page version</a> · 🌐 <a href="https://syedkhizarrayaz.github.io"><b>Portfolio</b></a> · Based in Istanbul (UTC+3), from Karachi. Open to remote roles worldwide.
 </p>
 
-<sub>Last updated 2026-11-23. This README, my CVs and the portfolio site are refreshed automatically from my project logs.</sub>
+<sub>Last updated 2026-11-29. This README, my CVs and the portfolio site are refreshed automatically from my project logs.</sub>

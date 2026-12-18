@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Syed Khizar Rayaz 👋</h1>
-<h3 align="center">Senior AI & Machine Learning Engineer · Agentic AI · RAG · Fintech Backends</h3>
+<h3 align="center">AI Engineer for Regulated Finance · Agentic AI for AML, GRC &amp; Compliance · Audit-Ready LLM Systems · On-Prem Models</h3>
 
 <p align="center">
   <a href="https://syedkhizarrayaz.github.io"><img src="https://img.shields.io/badge/Portfolio-syedkhizarrayaz.github.io-1F4E79?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
@@ -102,4 +102,4 @@ I build production AI for **banking compliance (AML / GRC), payments and trading
   📄 <a href="https://syedkhizarrayaz.github.io/Syed_Khizar_Rayaz_CV.pdf"><b>Download my CV (PDF)</b></a> · <a href="https://syedkhizarrayaz.github.io/Syed_Khizar_Rayaz_CV_OnePage.pdf">one-page version</a> · 🌐 <a href="https://syedkhizarrayaz.github.io"><b>Portfolio</b></a> · Based in Istanbul (UTC+3), from Karachi. Open to remote roles worldwide.
 </p>
 
-<sub>Last updated 2026-12-13. This README, my CVs and the portfolio site are refreshed automatically from my project logs.</sub>
+<sub>Last updated 2026-12-18. This README, my CVs and the portfolio site are refreshed automatically from my project logs.</sub>
